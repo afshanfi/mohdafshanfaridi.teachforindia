@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohd Afshan Faridi · Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a Teach For India Fellow and secondary Science teacher. Visitors scroll through Home, About, Fellowship, Be The Change Project, Projects and Contact sections with key achievements, classroom results and project details. Bright cyan and white Teach For India styling with large figures, like a Google Sites teacher portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#fff,#121212);--alt:light-dark(#fff,#121212);--ink:light-dark(#141414,#ededed);--mute:light-dark(#5c5c5c,#a8a8a8);--cy:#1f4fd1;--cyd:#1f4fd1;--ye:#c8960c;--or:#d9772b;--pk:#0e8a5f;--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--bar:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{line-height:1.1;margin:0}h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin-bottom:14px}h3{font-size:20px;font-weight:700;margin-bottom:8px}
+p{margin:0 0 12px}a{color:var(--cyd)}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}section.alt{background:var(--alt);border-top:1px solid var(--line)}
+.lede{font-size:18px;color:var(--mute);max-width:720px;margin-bottom:32px}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.c.s{border-top:4px solid var(--cy)}.c.o{border-top:4px solid var(--or)}.c.i{border-top:4px solid var(--pk)}.c.y{border-top:4px solid var(--ye)}
+.c ul{margin:0;padding-left:20px}.c li{margin-bottom:6px}
+.src{font-size:13px;color:var(--mute);margin-top:16px}
+.todo{font-size:14px;background:#fff7db;border-left:4px solid var(--ye);padding:10px 14px;border-radius:6px;margin-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bar)}
+header .w{display:flex;align-items:center;gap:20px;height:64px}
+header img{height:34px;width:auto;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:#2a2a2a;color:#fff}
+@media(max-width:700px){header .w{height:auto;flex-wrap:wrap;padding-top:10px;gap:4px}nav{margin-left:-12px;width:calc(100% + 12px)}}
+</style>
+<header><div class="w">
+<a href="#home" aria-label="Home"><img src="data:image/png;base64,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" alt="Teach For India"></a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#fellowship">Fellowship</a><a href="#classroom">Classroom</a><a href="#btcp">BTCP</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+#home{background:var(--bg);color:var(--ink);padding:64px 0 72px}
+.hero{display:grid;gap:40px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800;margin-bottom:20px}
+.hero p{font-size:17px;max-width:600px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{background:var(--bg);color:var(--ink);border:1px solid var(--ink);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.chips span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--k)}
+.wins{background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--cy);border-radius:18px;padding:28px}
+.wins h2{font-size:15px;font-weight:700;color:var(--mute);margin-bottom:18px;letter-spacing:0}
+.win{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.win b{font-size:30px;font-weight:800;line-height:1;color:var(--cy)}
+.win span{font-size:15px;line-height:1.4}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.win{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="home"><div class="w hero">
+<div>
+<p style="font-weight:700;margin-bottom:10px">Mathematics and Science Educator · Grades 9–12</p>
+<h1>Hi, I’m Mohd Afshan Faridi</h1>
+<p>I’m a Teach For India Fellow in Year 2, teaching Science to Grades 9 and 10 at GBSSS Sangam Vihar, a Delhi government school. In Year 1 at GBSSS Ayanagar, I taught Grade 11 Mathematics and Grade 9 Science.</p>
+<p>I came to teaching from Mathematics. I teach concept-first and through inquiry, and I design from data. I check where Students are, build a plan around the gaps and change course when the numbers, or my Students, tell me to.</p>
+<p>I believe education can lift a whole family out of its circumstances. After the Fellowship I want to keep building my career in the education sector.</p>
+<div class="chips"><span style="--k:var(--cy)">Leading Self</span><span style="--k:var(--or)">Leading Others</span><span style="--k:var(--pk)">Leading India</span></div>
+</div>
+<div class="wins">
+<h2>Key achievements</h2>
+<div class="win"><b>21 → 10</b><span>Students below the 33% pass mark in my Year 1 Grade 9 class, from mid-term to final</span></div>
+<div class="win"><b>19 of 21</b><span>of the lowest-scoring Students improved, by 11 marks on average</span></div>
+<div class="win"><b>4 of 4</b><span>Students repeating Grade 9 were promoted to Grade 10</span></div>
+<div class="win"><b>232</b><span>Students taught across 5 classrooms in 2 schools, Grades 9 to 11</span></div>
+<div class="win"><b>78</b><span>Grade 10 Students baselined for Project Sankhya, my numeracy project</span></div>
+<div class="win"><b>AIR 92</b><span>CSIR-UGC NET JRF in Mathematical Sciences, June 2026</span></div>
+</div>
+</div></section>
+
+<style>
+.about{display:grid;gap:20px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr)}
+.big{font-size:22px;font-weight:600;line-height:1.4}
+.ed b{display:block}.ed p{margin-bottom:14px}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="w">
+<h2>About me</h2>
+<p class="lede">A Mathematics graduate who chose the classroom.</p>
+<div class="about">
+<div class="c s"><h3>Why I joined</h3><p class="big">I believe education can lift an entire family out of its social and economic circumstances.</p><p>I was preparing for a PhD when a podcast introduced me to Teach For India. I joined to give back what I was given: the power of knowledge.</p></div>
+<div class="c ed"><h3>Education</h3>
+<p><b>M.Sc. Mathematics, May 2025</b>Hansraj College, University of Delhi. CGPA 7.85 out of 10. Third position in M.Sc. Mathematics at the college.</p>
+<p><b>B.Sc. (Honours) Mathematics, May 2023</b>Shaheed Bhagat Singh College, University of Delhi. CGPA 8.39 out of 10.</p></div>
+<div class="c o ed"><h3>Before the Fellowship</h3>
+<p><b>Senior Coordinator, Placement Cell</b>Department of Mathematics, University of Delhi, July 2024 to May 2025.</p><ul><li>Coordinated communication between faculty, postgraduate Students and external recruiters to support career readiness and campus recruitment.</li><li>Maintained and analysed placement data to streamline scheduling, reporting and coordination.</li></ul></div>
+</div>
+<div class="g" style="margin-top:20px">
+<div class="c y"><h3>Achievements</h3><ul><li>CSIR-UGC NET JRF, June 2026, All India Rank 92</li><li>CSIR-UGC NET LS, June 2024, All India Rank 81</li><li>Qualified GATE Mathematics, 2025 and March 2026</li><li>Merit-cum-Means Scholarship, 2023–2025</li></ul></div>
+<div class="c s"><h3>Teaching and pedagogy</h3><ul><li>Differentiated scaffolding</li><li>Formative and data-driven assessment</li><li>Interdisciplinary STEM design</li><li>Classroom management</li></ul></div>
+<div class="c"><h3>Tools and languages</h3><ul><li>Google Workspace (Docs, Sheets, Slides)</li><li>Microsoft Excel for assessment analytics</li><li>Python, Wolfram Mathematica</li><li>English and Hindi</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:56px}
+.tl .c{position:relative}.tl small{display:block;font-weight:700;color:var(--cyd);font-size:13px;margin-bottom:6px}
+@media(max-width:900px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.tl{grid-template-columns:minmax(0,1fr)}}
+.sub{font-size:24px;font-weight:800;margin:48px 0 16px}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat b{display:block;font-size:34px;font-weight:800;color:var(--cyd);line-height:1.1;margin-bottom:6px}
+.stat span{font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:#eef2fd;color:var(--ink);font-weight:700;font-size:14px}
+td.n{font-variant-numeric:tabular-nums}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:block;font-size:18px}.step i{display:block;font-style:normal;font-weight:700;color:var(--cyd);font-size:14px;margin:2px 0 8px}
+@media(max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="fellowship" class="alt"><div class="w">
+<h2>My Fellowship journey</h2>
+<p class="lede">Since June 2025: two schools, five classrooms, 232 Students and one idea: learn from what Students show me, and act on it.</p>
+
+<div class="tl">
+<div class="c"><small>Before</small><h3>Mathematics, DU</h3><p>B.Sc. (Hons) 2023, M.Sc. 2025. Senior Coordinator of the Placement Cell, 2024–25.</p></div>
+<div class="c s"><small>Year 1 · 2025–26</small><h3>GBSSS Ayanagar</h3><p>Grade 11 Mathematics and Grade 9 Science. 2 classrooms, 90 Students. Grade 9 with my co-fellow Ayush Ratan.</p></div>
+<div class="c s"><small>Year 2 · 2026–27</small><h3>GBSSS Sangam Vihar</h3><p>Moved with my school team. Grade 9 Science (1 section) and Grade 10 Science (2 sections). 3 classrooms, 142 Students. With co-fellows Prakhar, Sukant and Fardeen.</p></div>
+<div class="c y"><small>Next</small><h3>The education sector</h3><p>Building on what the Fellowship has taught me.</p></div>
+</div>
+
+<div class="g">
+<div class="c s"><h3>Leading Self</h3><p><b>I learn, unlearn and act on feedback.</b></p>
+<p>After my Year 1 mid-year Leadership Journey Conversation, I committed to remedial classes, project-based learning and peer teaching to manage a large class and the pace of the syllabus.</p>
+<p>In Year 2, when classroom culture dipped, I asked my Students what was going wrong. One said the lectures felt boring and asked for slides. I checked with the class and moved to slide-based lessons.</p>
+<p>I used to be rigid about how teaching should happen. I have become more patient and humble, and I believe change is possible, though it takes time.</p></div>
+<div class="c o"><h3>Leading Others</h3><p><b>I give Students real responsibility.</b></p>
+<p>With Ayush, I built a writing tracker, daily stars for behaviour and responses, and weekly monitors and row leaders. Responsibilities were shared equally, and no one was judged by past performance.</p>
+<p>Within a few months, four Students repeating Grade 9 were writing consistently and ranking in the top 10 on our trackers. All four were promoted, and one scored above 70%.</p></div>
+<div class="c i"><h3>Leading India</h3><p><b>I stay close to families and the community.</b></p>
+<p>I lived in the Ayanagar community and met parents who run local shops and businesses. Each week I called 3 to 4 parents to visit the school and hear about their child’s progress.</p>
+<p>A poetry passion project gave Students a creative outlet to build confidence and reflect on the assets and challenges of their communities.</p></div>
+</div>
+
+<p class="sub">How I teach</p>
+<div class="g">
+<div class="c s"><h3>Concept-first lessons</h3><p>Lessons that build strong foundations in algebraic reasoning, mathematical modelling and scientific inquiry.</p></div>
+<div class="c s"><h3>Data-informed teaching</h3><p>I analyse assessment data to find conceptual gaps, then scaffold for different levels of readiness with targeted plans and formative checks.</p></div>
+<div class="c o"><h3>Mathematics inside Science</h3><p>Project Sankhya builds the number fluency and reasoning Students need to master secondary Science.</p></div>
+<div class="c i"><h3>Partnership</h3><p>I work with parents, school leaders and fellow teachers to build an inclusive classroom culture and track each Student’s overall progress.</p></div>
+</div>
+
+<p class="sub">Year 1 results: Class 9A Science</p>
+<div class="stats">
+<div class="stat"><b>21 → 10</b><span>Students below 33%, mid-term to final exam</span></div>
+<div class="stat"><b>46 → 57</b><span>of 67 Students at or above 33%</span></div>
+<div class="stat"><b>34.9 → 38.9</b><span>class average, out of 80 marks</span></div>
+<div class="stat"><b>19 of 21</b><span>lowest-scoring Students improved, by 11 marks on average</span></div>
+</div>
+<p class="src">Source: Class 9A Science, mid-term and final term exams (80 marks each), 67 Students; final marks from the DOE award list. Aggregated results only.</p>
+
+<p class="sub">Year 2: where my Students are starting</p>
+<div style="overflow-x:auto"><table>
+<tr><th>Class</th><th>Assessed</th><th>High Potential (60%+)</th><th>Potential (50–59%)</th><th>Borderline (40–49%)</th><th>Risk (below 40%)</th></tr>
+<tr><td>Grade 9</td><td class="n">55</td><td class="n">17</td><td class="n">18</td><td class="n">7</td><td class="n">13</td></tr>
+<tr><td>Grade 10, class 1</td><td class="n">43</td><td class="n">11</td><td class="n">11</td><td class="n">15</td><td class="n">6</td></tr>
+<tr><td>Grade 10, class 2</td><td class="n">43</td><td class="n">17</td><td class="n">15</td><td class="n">5</td><td class="n">6</td></tr>
+</table></div>
+<p class="src">Source: Science, Summative Assessment 1 (SA1) class tracker. Absent Students excluded.</p>
+
+<div class="g" style="margin-top:24px">
+<div class="c s"><h3>Our class vision</h3><p>Empathetic and curious members of our community, thinking critically before we act, listening to others and co-creating solutions to the problems we face.</p></div>
+<div class="c y"><h3>My goal for the year</h3><p class="big" style="font-size:20px">Every Grade 10 Student passes the board exams.</p><p>In SA1 Science, 4 Students were below the 33% pass mark. In Grade 9, I am focusing on the 13 Students in the Risk band.</p></div>
+</div>
+
+<p class="sub">How I design a lesson for 55 Students</p>
+<div class="steps">
+<div class="step"><b>Spark</b><i>5 min</i>A puzzle opens the lesson: how can an atom weigh 35.5?</div>
+<div class="step"><b>Key Learning</b><i>25 min</i>Short ideas, notebook activities and quick quizzes with finger-voting.</div>
+<div class="step"><b>Writing Task</b><i>10 min</i>Three levels: explain it, calculate it, prove it.</div>
+<div class="step"><b>Exit Ticket</b><i>5 min</i>Three questions. The answers sort tomorrow’s starter.</div>
+</div>
+<p class="src">Every activity is seat-based, as there is no floor space: everyone writes first, partners compare, and we answer together on a count of 3. Example: Grade 9 lesson on isotopes and isobars.</p>
+</div></section>
+
+<style>
+.bt{display:grid;gap:20px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media(max-width:860px){.bt{grid-template-columns:minmax(0,1fr)}}
+.bar{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) 2.5rem;gap:12px;align-items:center;margin:12px 0}
+.bar span{font-size:15px}.bar em{font-style:normal;font-weight:700;text-align:right}
+.tr{height:14px;background:light-dark(#e6e6e6,#333);border-radius:7px;overflow:hidden}.tr i{display:block;height:100%;background:var(--or);border-radius:7px}
+.ph{list-style:none;padding:0;margin:0}.ph li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}.ph li b{color:var(--or)}
+.target{background:#fff4ea;color:var(--ink);border:1px solid #f3d6bd;border-top:4px solid var(--or);border-radius:14px;padding:24px;margin-top:20px}
+.target b{display:block;font-size:34px;font-weight:800;color:var(--or);line-height:1.1;margin-bottom:6px}
+</style>
+<style>
+.gal{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal .ph0:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.ph0{aspect-ratio:4/3;border:2px dashed #c9cfdb;border-radius:14px;background:#f7f8fb;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--mute);font-size:14px;gap:6px}
+.ph0 svg{width:36px;height:36px;stroke:#9aa3b5}
+.ph0 b{color:var(--ink);font-size:15px}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .ph0:first-child{grid-row:auto;aspect-ratio:16/9}}
+</style>
+<section id="classroom" class="alt"><div class="w">
+<h2>In the classroom</h2>
+<p class="lede">Moments from my classrooms at GBSSS Ayanagar and GBSSS Sangam Vihar.</p>
+<div class="gal" id="gal"></div>
+<p class="src">Photos are shared only with consent for this use.</p>
+</div></section>
+
+<section id="btcp"><div class="w">
+<h2>Be The Change Project: Project Sankhya</h2>
+<p class="lede">A numeracy intervention for my Grade 10 Students, so that weak number skills stop holding them back in Science.</p>
+<div class="bt">
+<div class="c o">
+<h3>The problem</h3>
+<p>Grade 10 Science asks Students to work with decimals, fractions, roots, formulas and unit conversions. A diagnostic in August showed that many were losing marks on the Mathematics inside the Science, not on the Science itself.</p>
+<h3 style="margin-top:20px">Baseline in August: 15.4 out of 25 (62%)</h3>
+<div id="bars"></div>
+<p class="src">Average score per skill, out of 5. 78 Students assessed. Fractions and conversions were the weakest skills, so the targeted lessons focus there.</p>
+<div class="ph0" style="margin-top:16px;aspect-ratio:16/7"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><b>Photo: a Project Sankhya session</b></div>
+</div>
+<div>
+<div class="c o"><h3>Four phases</h3>
+<ul class="ph">
+<li><b>August</b>Diagnostic baseline</li>
+<li><b>16 Aug – 30 Oct</b>Targeted lessons</li>
+<li><b>1 – 15 Nov</b>Benchmark</li>
+<li><b>From 16 Nov</b>Science integration</li>
+</ul></div>
+<div class="target"><b>20.2 / 25</b>Stretch target for the benchmark: a mean of 81%, with 47 of 78 Students scoring 20 or more.</div>
+</div>
+</div>
+<p class="todo"><b>To add:</b> the benchmark results and what changed for Students.</p>
+</div></section>
+
+<section id="projects" class="alt"><div class="w">
+<h2>Projects</h2>
+<p class="lede">Work beyond the syllabus, with my co-fellows and Students.</p>
+<div class="g">
+<div class="c i"><h3>KS4 Newsletter Essays</h3><p>I mentor three Grade 10 Students whose essays we are submitting to the KS4 newsletter, published by Teach For India. I support their research and edit their drafts, with my co-fellow Prakhar Gangwar, a Fellow advisor in KS4.</p></div>
+<div class="c y"><h3>High School Internship Program</h3><p>A programme by Young Founders School, which Prakhar and I are taking forward with our Grade 10 Students. It has just begun.</p></div>
+<div class="c i"><h3>Poetry passion project</h3><p>In Year 1, Students wrote poetry to express themselves, build confidence and reflect on the assets and challenges of their communities.</p></div>
+<div class="c o"><h3>Student leadership system</h3><p>In Year 1, with Ayush Ratan: writing trackers, daily stars and rotating monitors and row leaders, so every Student held real responsibility.</p></div>
+</div>
+<p class="todo"><b>To add:</b> what the Students have produced so far, and how the internship works and your role in it.</p>
+</div></section>
+
+<style>
+#contact{border-top:1px solid var(--line)}
+.ev a{display:block;font-weight:700;margin-bottom:2px}.ev p{font-size:14px;color:var(--mute)}
+footer{background:var(--bg);color:var(--mute);font-size:13px;padding:24px 0;border-top:1px solid var(--line)}
+</style>
+<section id="contact"><div class="w">
+<h2>Get in touch</h2>
+<p class="lede">I am exploring roles in the education sector after my Fellowship ends in May 2027.</p>
+<div class="g">
+<div class="c"><h3>Contact</h3><p>Email: <i>add your work email</i></p><p>LinkedIn: <a href="https://www.linkedin.com/in/mohdafshanfaridi/">linkedin.com/in/mohdafshanfaridi</a></p><p class="src">Add your email yourself.</p></div>
+<div class="c ev"><h3>Evidence</h3>
+<a href="https://docs.google.com/presentation/d/1lqdwqq66IeWynTdLMb5NqT1MBy8_eByQ">Lesson: Isotopes and Isobars</a><p>Spark, Key Learning, Writing Task, Exit Ticket</p>
+<a href="https://docs.google.com/presentation/d/1RNgrzzm4X39NBDS5QKPSqriltq4GmQGDq6Wg6JWAGY4">Lesson: Control and Coordination</a><p>A Big Question linking organs to society</p>
+<a href="https://docs.google.com/spreadsheets/d/14dcfZyuOAW4JL_l24auki3ti2o4ETjRGsfA_FBrXdcY">Long Term Plans, Grades 9 and 10</a><p>Vision, goals and unit plans</p>
+</div>
+</div>
+</div></section>
+<footer><div class="w">Mohd Afshan Faridi · Teach For India Fellow, 2025–27</div></footer>
+
+<script>
+{
+const s=[["Decimals",3.1],["Fractions",2.7],["Squares and roots",3.1],["Variable isolation",3.6],["Conversions",2.9]];
+const ic='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>';
+const ph=["Students at work in a Science lesson","A Spark or Key Learning moment","Peer teaching or partner work","Student writing or notebook work","Student leaders: monitors and row leaders","Community or parent engagement"];
+document.getElementById('gal').innerHTML=ph.map(t=>`<div class="ph0">${ic}<b>Photo</b>${t}</div>`).join('');
+document.getElementById('bars').innerHTML=s.map(([n,v])=>`<div class="bar"><span>${n}</span><div class="tr"><i style="width:${v/5*100}%"></i></div><em>${v}</em></div>`).join('');
+}
+</script>
+</body>
+</html>
