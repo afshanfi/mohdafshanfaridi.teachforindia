@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:light-dark(#fff,#121212);--alt:light-dark(#fff,#121212);--ink:light-dark(#141414,#ededed);--mute:light-dark(#5c5c5c,#a8a8a8);--cy:#1f4fd1;--cyd:#1f4fd1;--ye:#c8960c;--or:#d9772b;--pk:#0e8a5f;--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--bar:#111}
+:root{color-scheme:light;--bg:light-dark(#fff,#121212);--alt:light-dark(#fff,#121212);--ink:light-dark(#141414,#ededed);--mute:light-dark(#5c5c5c,#a8a8a8);--cy:#3a4750;--cyd:#3a4750;--gr:#0e8a5f;--gy:#8a9298;--ye:#c8960c;--or:#d9772b;--pk:#0e8a5f;--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);--bar:#111}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
@@ -55,7 +55,7 @@ nav a:hover,nav a:focus-visible{background:#2a2a2a;color:#fff}
 .wins{background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--cy);border-radius:18px;padding:28px}
 .wins h2{font-size:15px;font-weight:700;color:var(--mute);margin-bottom:18px;letter-spacing:0}
 .win{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
-.win b{font-size:30px;font-weight:800;line-height:1;color:var(--cy)}
+.win b{font-size:30px;font-weight:800;line-height:1;color:var(--gr)}.win b s,.stat b s{color:var(--gy);text-decoration:none}
 .win span{font-size:15px;line-height:1.4}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.win{grid-template-columns:minmax(0,1fr);gap:4px}}
@@ -71,8 +71,9 @@ nav a:hover,nav a:focus-visible{background:#2a2a2a;color:#fff}
 </div>
 <div class="wins">
 <h2>Key achievements</h2>
-<div class="win"><b>21 → 10</b><span>Students below the 33% pass mark in my Year 1 Grade 9 class, from mid-term to final</span></div>
-<div class="win"><b>19 of 21</b><span>of the lowest-scoring Students improved, by 11 marks on average</span></div>
+<div class="win"><b>24 of 67</b><span>Students in my Year 1 Grade 9 class moved up at least one band from mid-term to final; only 5 moved down</span></div>
+<div class="win"><b><s>17 →</s> 20</b><span>Students at High Potential (60%+) in the same class, with 15 of the 17 staying at that level</span></div>
+<div class="win"><b><s>21 →</s> 10</b><span>Students below the 33% pass mark in the same class</span></div>
 <div class="win"><b>4 of 4</b><span>Students repeating Grade 9 were promoted to Grade 10</span></div>
 <div class="win"><b>232</b><span>Students taught across 5 classrooms in 2 schools, Grades 9 to 11</span></div>
 <div class="win"><b>78</b><span>Grade 10 Students baselined for Project Sankhya, my numeracy project</span></div>
@@ -111,15 +112,15 @@ nav a:hover,nav a:focus-visible{background:#2a2a2a;color:#fff}
 .sub{font-size:24px;font-weight:800;margin:48px 0 16px}
 .stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
 .stat{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--cy);border-radius:14px;padding:20px}
-.stat b{display:block;font-size:34px;font-weight:800;color:var(--cyd);line-height:1.1;margin-bottom:6px}
+.stat b{display:block;font-size:34px;font-weight:800;color:var(--gr);line-height:1.1;margin-bottom:6px}
 .stat span{font-size:15px}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
-th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:#eef2fd;color:var(--ink);font-weight:700;font-size:14px}
-td.n{font-variant-numeric:tabular-nums}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:#f1f3f4;color:var(--ink);font-weight:700;font-size:14px}
+td.n{font-variant-numeric:tabular-nums}.stk tr.chg td{font-weight:700}
 .steps{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .step{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--cy);border-radius:14px;padding:18px}
 .g3{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}.wide2{grid-column:1/-1}@media(max-width:900px){.g3{grid-template-columns:minmax(0,1fr)}}.me{display:grid;gap:8px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:8px}.me p{margin:8px 0 6px;color:var(--cyd)}.me ul{font-size:15px}
-@media(max-width:640px){.stk tr:first-child{display:none}.stk tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.stk td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 14px}.stk td:first-child{font-weight:700;font-size:16px}.stk td:not(:first-child)::before{content:attr(data-l);color:var(--mute)}}
+@media(max-width:640px){.stk tr:first-child{display:none}.stk tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}.stk td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 14px}.stk td:first-child{font-weight:700;font-size:16px}.stk td:not(:first-child)::before{content:attr(data-l);color:var(--mute)}.stk td:empty{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 .step b{display:block;font-size:18px}.step i{display:block;font-style:normal;font-weight:700;color:var(--cyd);font-size:14px;margin:2px 0 8px}
 @media(max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -167,18 +168,24 @@ td.n{font-variant-numeric:tabular-nums}
 <div class="me">
 <div><p><b>Daily checks</b></p><ul><li><b>Exit tickets:</b> three questions at the end of every lesson. The answers decide tomorrow’s starter.</li><li><b>Finger-voting quizzes</b> during Key Learning show me in seconds who has understood.</li><li><b>Count-of-3 answers:</b> the whole class answers together, so no one can hide.</li></ul></div>
 <div><p><b>Class trackers</b></p><ul><li><b>Assessment tracker</b> in Google Sheets and Excel, with every Student’s marks by test.</li><li><b>Performance bands</b> after each assessment: High Potential (60% and above), Potential (45–59%), Borderline (35–44%) and Risk (below 35%).</li><li><b>Writing and behaviour trackers</b> with daily stars, which motivated Students to write and showed who needed support.</li></ul></div>
-<div><p><b>Measuring growth</b></p><ul><li><b>Baseline to final:</b> I compare each Student’s mid-term and final marks, not only the class average, to see who moved.</li><li><b>Band movement:</b> I track how many Students leave the Risk band. In Year 1, 39% of Risk Students moved up.</li><li><b>Targets from data:</b> Year 2 stretch targets come from Year 1 band movement. Sankhya targets close half of each Student’s gap to full marks.</li><li><b>Cross-checking:</b> I recompute averages from raw marks and check them against the official award list.</li></ul></div>
-<div><p><b>Acting on the data</b></p><ul><li><b>Three-level writing tasks:</b> explain it, calculate it, prove it.</li><li><b>Remedial classes and peer teaching</b> for Students who are behind.</li><li><b>Focus groups from data:</b> in Year 2, the 13 Grade 9 Students in the Risk band (below 35%) in SA1 Science, and the 15 Borderline Students in one Grade 10 class.</li></ul></div>
+<div><p><b>Measuring growth</b></p><ul><li><b>Baseline to final:</b> I compare each Student’s mid-term and final marks, not only the class average, to see who moved.</li><li><b>Band movement:</b> I track how many Students leave the Risk band. In Year 1, 17 of 35 Risk Students (49%) moved up, and High Potential grew from 17 to 20.</li><li><b>Targets from data:</b> Year 2 stretch targets come from Year 1 band movement. Sankhya targets close half of each Student’s gap to full marks.</li><li><b>Cross-checking:</b> I recompute averages from raw marks and check them against the official award list.</li></ul></div>
+<div><p><b>Acting on the data</b></p><ul><li><b>Three-level writing tasks:</b> explain it, calculate it, prove it.</li><li><b>Remedial classes and peer teaching</b> for Students who are behind.</li><li><b>Focus groups from data:</b> in Year 2, the 13 Grade 9 Students in the Risk band (below 35%) in SA1 Science, and the 15 Borderline Students in one Grade 10 class.</li><li><b>Stretching the strongest:</b> 45 of my 141 Students are High Potential (60%+) in SA1 Science, and 15 scored 75% or above. They take on “prove it” writing tasks, and some go further through the KS4 newsletter essays and the Young Founders School internship.</li></ul></div>
 </div></div>
 </div>
 
 <p class="sub">Year 1 results: Class 9A Science</p>
 <div class="stats">
-<div class="stat"><b>21 → 10</b><span>Students below 33%, mid-term to final exam</span></div>
-<div class="stat"><b>46 → 57</b><span>of 67 Students at or above 33%</span></div>
-<div class="stat"><b>34.9 → 38.9</b><span>class average, out of 80 marks</span></div>
+<div class="stat"><b><s>21 →</s> 10</b><span>Students below 33%, mid-term to final exam</span></div>
+<div class="stat"><b><s>46 →</s> 57</b><span>of 67 Students at or above 33%</span></div>
+<div class="stat"><b><s>34.9 →</s> 38.9</b><span>class average, out of 80 marks</span></div>
 <div class="stat"><b>19 of 21</b><span>lowest-scoring Students improved, by 11 marks on average</span></div>
 </div>
+<div style="margin-top:20px"><table class="stk">
+<tr><th>Exam</th><th>Students</th><th>High Potential (60%+)</th><th>Potential (45–59%)</th><th>Borderline (35–44%)</th><th>Risk (below 35%)</th></tr>
+<tr><td data-l="Exam">Mid-term</td><td data-l="Students" class="n">67</td><td data-l="High Potential (60%+)" class="n">17</td><td data-l="Potential (45–59%)" class="n">9</td><td data-l="Borderline (35–44%)" class="n">6</td><td data-l="Risk (below 35%)" class="n">35</td></tr>
+<tr><td data-l="Exam">Final term</td><td data-l="Students" class="n">67</td><td data-l="High Potential (60%+)" class="n">20</td><td data-l="Potential (45–59%)" class="n">13</td><td data-l="Borderline (35–44%)" class="n">15</td><td data-l="Risk (below 35%)" class="n">19</td></tr>
+<tr class="chg"><td data-l="Exam">Change</td><td data-l="Students" class="n"></td><td data-l="High Potential (60%+)" class="n">+3</td><td data-l="Potential (45–59%)" class="n">+4</td><td data-l="Borderline (35–44%)" class="n">+9</td><td data-l="Risk (below 35%)" class="n">−16</td></tr>
+</table></div>
 <p class="src">Source: Class 9A Science, mid-term and final term exams (80 marks each), 67 Students; final marks from the DOE award list.</p>
 
 <p class="sub">Year 2: where my Students are starting</p>
@@ -201,19 +208,21 @@ td.n{font-variant-numeric:tabular-nums}
 <p class="sub">Targets for the final exams</p>
 <div class="tg">
 <div class="c i"><h3>Grade 10 board exams</h3>
+<div class="tr2"><span>Students at High Potential (60%+)</span><b><s>28 →</s> 41 of 86</b></div>
 <div class="tr2"><span>Students in the Risk band (below 35%)</span><b><s>12 →</s> 0</b></div>
 <div class="tr2"><span>Students below the 33% pass mark</span><b><s>4 →</s> 0</b></div>
 <div class="tr2"><span>Students passing</span><b><s>82 →</s> 86 of 86</b></div></div>
 <div class="c i"><h3>Grade 9 final exams</h3>
+<div class="tr2"><span>Students at High Potential (60%+)</span><b><s>17 →</s> 26 of 55</b></div>
 <div class="tr2"><span>Students in the Risk band (below 35%)</span><b><s>13 →</s> 4</b></div>
 <div class="tr2"><span>Students at 35% or above</span><b><s>42 →</s> 51 of 55</b></div>
 <div class="tr2"><span>Share of the class at 35% or above</span><b><s>76% →</s> 93%</b></div></div>
 </div>
-<p class="src">Targets, not results: each starts from SA1 Science. To get there, the Risk-band Students get remedial classes, peer teaching and weekly exit-ticket checks, and Grade 10 Students build number skills through Project Sankhya. Actual results will be added after the finals.</p>
+<p class="src">Targets, not results: each starts from SA1 Science. High Potential targets assume half of the Students in the Potential band move up. To get there, High Potential Students take on stretch tasks, the Risk-band Students get remedial classes, peer teaching and weekly exit-ticket checks, and Grade 10 Students build number skills through Project Sankhya. Actual results will be added after the finals.</p>
 
 <div class="g" style="margin-top:24px">
 <div class="c s"><h3>Our class vision</h3><p>Empathetic and curious members of our community, thinking critically before we act, listening to others and co-creating solutions to the problems we face.</p></div>
-<div class="c y"><h3>My goal for the year</h3><p class="big" style="font-size:20px">Every Grade 10 Student passes the board exams.</p><p>In SA1 Science, 4 of my 86 Grade 10 Students were below the 33% pass mark, and 12 were in the Risk band (below 35%). In Grade 9, I am focusing on the 13 Students in the Risk band.</p></div>
+<div class="c y"><h3>My goal for the year</h3><p class="big" style="font-size:20px">Every Grade 10 Student passes the board exams.</p><p>In SA1 Science, 28 of my 86 Grade 10 Students were already High Potential (60%+), 12 were in the Risk band (below 35%), and 4 were below the 33% pass mark. In Grade 9, 17 Students are High Potential, and I am focusing on the 13 Students in the Risk band.</p></div>
 </div>
 
 <p class="sub">How I design a lesson for 55 Students</p>
